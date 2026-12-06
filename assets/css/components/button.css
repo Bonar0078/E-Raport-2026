@@ -1,0 +1,44 @@
+.btn-primary {
+  --bs-btn-bg: var(--primary);
+  --bs-btn-border-color: var(--primary);
+  --bs-btn-hover-bg: var(--primary-hover);
+  --bs-btn-hover-border-color: var(--primary-hover);
+  --bs-btn-active-bg: var(--primary-hover);
+  --bs-btn-active-border-color: var(--primary-hover);
+  --bs-btn-disabled-bg: #8aa8a1;
+  --bs-btn-disabled-border-color: #8aa8a1;
+  font-weight: 700;
+  border-radius: 10px;
+  padding: 0.72rem 1.1rem;
+  box-shadow: none !important;
+}
+
+.btn-ghost {
+  background: transparent;
+  border: 1px solid var(--line);
+  color: var(--ink);
+  font-weight: 600;
+  border-radius: 10px;
+}
+
+.btn-ghost:hover {
+  background: var(--bg-strong);
+  border-color: #cfdad6;
+  color: var(--ink);
+}
+
+.icon-btn {
+  width: 42px;
+  height: 42px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  border-radius: 10px;
+  color: var(--ink);
+}
+
+.icon-btn:hover {
+  background: var(--bg-strong);
+}

@@ -1,0 +1,139 @@
+.login-body {
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse 700px 500px at 10% 10%, rgba(31, 106, 90, 0.07), transparent 70%),
+    linear-gradient(180deg, #f7f9f8 0%, #eef3f1 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.login-shell {
+  width: 100%;
+  max-width: 1040px;
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 24px;
+  align-items: stretch;
+}
+
+.login-panel-brand {
+  padding: 40px 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.brand-kicker {
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--primary);
+  margin-bottom: 14px;
+}
+
+.brand-title {
+  font-size: clamp(2rem, 4vw, 3.2rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  color: #142120;
+  margin-bottom: 16px;
+  line-height: 1.1;
+}
+
+.brand-copy {
+  font-size: 1.02rem;
+  color: #5a6a67;
+  max-width: 440px;
+  line-height: 1.75;
+  margin-bottom: 28px;
+}
+
+.brand-points {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.brand-point {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #3f504d;
+  font-size: 0.92rem;
+  font-weight: 500;
+}
+
+.brand-point-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 999px;
+  background: #7ba79b;
+  flex: 0 0 auto;
+}
+
+.login-panel-form {
+  display: flex;
+  align-items: center;
+}
+
+.login-card {
+  width: 100%;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  padding: 36px;
+  box-shadow: var(--shadow);
+}
+
+.login-card-header {
+  margin-bottom: 24px;
+}
+
+.login-title {
+  font-size: 1.7rem;
+  font-weight: 800;
+  color: var(--ink);
+  letter-spacing: -0.02em;
+  margin: 6px 0 8px;
+}
+
+.login-subtitle {
+  color: var(--ink-muted);
+  font-size: 0.94rem;
+}
+
+.login-meta {
+  margin: 16px 0 22px;
+  font-size: 0.88rem;
+}
+
+.login-submit {
+  min-height: 48px;
+}
+
+.login-note {
+  margin-top: 20px;
+  font-size: 0.82rem;
+  color: #72817e;
+  text-align: center;
+}
+
+@media (max-width: 991.98px) {
+  .login-shell {
+    grid-template-columns: 1fr;
+    max-width: 560px;
+  }
+  .login-panel-brand {
+    padding: 12px 4px 0;
+  }
+  .brand-copy { max-width: none; }
+}
+
+@media (max-width: 575.98px) {
+  .login-body { padding: 16px; }
+  .login-card { padding: 24px 20px; border-radius: 16px; }
+  .login-title { font-size: 1.45rem; }
+}

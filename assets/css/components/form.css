@@ -1,0 +1,36 @@
+.form-label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #2a3a37;
+  margin-bottom: 0.45rem;
+}
+
+.form-control,
+.form-select {
+  border: 1px solid #cfdbd7;
+  border-radius: 10px;
+  padding: 0.72rem 0.9rem;
+  color: var(--ink);
+  background-color: #fff;
+  min-height: 46px;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: #7ba79b;
+  box-shadow: 0 0 0 0.2rem rgba(31, 106, 90, 0.1);
+}
+
+.form-control::placeholder {
+  color: #93a09d;
+}
+
+.form-check-input:checked {
+  background-color: var(--primary);
+  border-color: var(--primary);
+}
+
+.form-check-input:focus {
+  box-shadow: 0 0 0 0.2rem rgba(31, 106, 90, 0.1);
+  border-color: #7ba79b;
+}
