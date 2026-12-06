@@ -9,6 +9,10 @@ export const MENU_ITEMS = [
     section: "Master Data",
     items: [
       { label: "Data Siswa", href: "/pages/master/siswa.html", icon: "bi-people", page: "students", roles: ["super_admin"] },
+      { label: "Data Guru", href: "/pages/master/guru.html", icon: "bi-person-badge", page: "teachers", roles: ["super_admin"] },
+      { label: "Mata Pelajaran", href: "/pages/master/mapel.html", icon: "bi-book", page: "subjects", roles: ["super_admin"] },
+      { label: "Kelas", href: "/pages/master/kelas.html", icon: "bi-building", page: "classes", roles: ["super_admin"] },
+      { label: "Penugasan Guru", href: "/pages/master/penugasan.html", icon: "bi-person-check", page: "assignments", roles: ["super_admin"] },
     ],
   },
   {

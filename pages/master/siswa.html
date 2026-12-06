@@ -21,30 +21,29 @@
           <div>
             <p class="eyebrow mb-1">Master Data</p>
             <h1 class="page-title">Data Siswa</h1>
-            <p class="page-subtitle">Kelola data siswa. (Modul fondasi — daftar awal.)</p>
+            <p class="page-subtitle">Kelola data siswa.</p>
           </div>
+          <button class="btn btn-primary" id="btn-add"><i class="bi bi-plus-lg me-1"></i>Tambah Siswa</button>
         </div>
         <section id="page-alerts" class="page-alerts" aria-live="polite"></section>
+        <section class="panel-card d-none" id="form-panel">
+          <div class="panel-header"><div><h2 class="panel-title" id="form-title">Tambah Siswa</h2></div></div>
+          <form id="data-form" class="row g-3">
+            <input type="hidden" id="record-id">
+            <div class="col-md-3"><label class="form-label" for="student_number">No. Induk</label><input class="form-control" id="student_number"></div>
+            <div class="col-md-3"><label class="form-label" for="nisn">NISN</label><input class="form-control" id="nisn"></div>
+            <div class="col-md-6"><label class="form-label" for="full_name">Nama Lengkap *</label><input class="form-control" id="full_name" required></div>
+            <div class="col-md-3"><label class="form-label" for="gender">Jenis Kelamin</label><select class="form-select" id="gender"><option value="">-</option><option value="male">Laki-laki</option><option value="female">Perempuan</option></select></div>
+            <div class="col-md-3"><label class="form-label" for="is_active">Status</label><select class="form-select" id="is_active"><option value="true">Aktif</option><option value="false">Nonaktif</option></select></div>
+            <div class="col-12 d-flex gap-2"><button class="btn btn-primary" type="submit" id="btn-save">Simpan</button><button class="btn btn-ghost" type="button" id="btn-cancel">Batal</button></div>
+          </form>
+        </section>
         <section class="panel-card">
-          <div class="panel-header">
-            <div>
-              <h2 class="panel-title">Daftar siswa</h2>
-              <p class="panel-subtitle">Menampilkan siswa aktif.</p>
-            </div>
-          </div>
+          <div class="panel-header"><div><h2 class="panel-title">Daftar siswa</h2><p class="panel-subtitle" id="table-subtitle">Memuat...</p></div></div>
           <div class="table-responsive">
             <table class="table align-middle mb-0">
-              <thead>
-                <tr>
-                  <th>No. Induk</th>
-                  <th>Nama</th>
-                  <th>NISN</th>
-                  <th>Status</th>
-                </tr>
-              </thead>
-              <tbody id="students-table-body">
-                <tr><td colspan="4" class="text-muted">Memuat data...</td></tr>
-              </tbody>
+              <thead><tr><th>No. Induk</th><th>NISN</th><th>Nama</th><th>L/P</th><th>Status</th><th class="text-end">Aksi</th></tr></thead>
+              <tbody id="table-body"><tr><td colspan="6" class="text-muted">Memuat data...</td></tr></tbody>
             </table>
           </div>
         </section>
