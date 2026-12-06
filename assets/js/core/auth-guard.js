@@ -17,13 +17,13 @@ export async function getCurrentProfile(session) {
   const userId = session.user.id;
   const { data: profile, error: profileError } = await supabase
     .from("profiles")
-    .select("id, email, full_name, status")
+    .select("id, email, full_name, is_active")
     .eq("id", userId)
     .maybeSingle();
 
   if (profileError) throw profileError;
   if (!profile) throw new Error("Profil pengguna tidak ditemukan.");
-  if (profile.status !== "active") throw new Error("Akun Anda tidak aktif. Hubungi admin sekolah.");
+  if (profile.is_active !== true) throw new Error("Akun Anda tidak aktif. Hubungi admin sekolah.");
 
   const { data: roleRows, error: roleError } = await supabase
     .from("user_roles")

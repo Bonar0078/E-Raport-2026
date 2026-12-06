@@ -19,7 +19,7 @@ async function loadStudents() {
   const tbody = document.getElementById("students-table-body");
   const { data, error } = await supabase
     .from("students")
-    .select("student_number, full_name, nisn, status")
+    .select("student_number, full_name, nisn, is_active")
     .order("full_name", { ascending: true })
     .limit(50);
 
@@ -33,7 +33,7 @@ async function loadStudents() {
       <td>${escapeHtml(s.student_number)}</td>
       <td>${escapeHtml(s.full_name)}</td>
       <td>${escapeHtml(s.nisn || "-")}</td>
-      <td>${escapeHtml(s.status)}</td>
+      <td>${s.is_active ? "Aktif" : "Nonaktif"}</td>
     </tr>
   `).join("");
 }
