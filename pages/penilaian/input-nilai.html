@@ -21,23 +21,47 @@
           <div>
             <p class="eyebrow mb-1">Penilaian</p>
             <h1 class="page-title">Input Nilai</h1>
-            <p class="page-subtitle">Modul penilaian (fondasi). Form input akan dihubungkan ke penugasan guru.</p>
+            <p class="page-subtitle">Pilih penugasan, isi nilai per komponen, lalu simpan atau ajukan.</p>
           </div>
         </div>
         <section id="page-alerts" class="page-alerts" aria-live="polite"></section>
+
         <section class="panel-card">
           <div class="panel-header">
             <div>
-              <h2 class="panel-title">Penugasan saya</h2>
-              <p class="panel-subtitle">Daftar kelas/mapel yang ditugaskan ke akun Anda.</p>
+              <h2 class="panel-title">Pilih penugasan</h2>
+              <p class="panel-subtitle">Hanya penugasan aktif milik akun Anda yang tampil.</p>
             </div>
           </div>
-          <div id="assignments-empty" class="text-muted">Memuat penugasan...</div>
+          <div class="row g-3 align-items-end">
+            <div class="col-md-8">
+              <label class="form-label" for="assignment-select">Penugasan</label>
+              <select class="form-select" id="assignment-select"><option value="">Memuat...</option></select>
+            </div>
+            <div class="col-md-4">
+              <button class="btn btn-primary w-100" id="btn-load" type="button">Muat Nilai</button>
+            </div>
+          </div>
+        </section>
+
+        <section class="panel-card d-none" id="grading-panel">
+          <div class="panel-header">
+            <div>
+              <h2 class="panel-title" id="grading-title">Nilai Siswa</h2>
+              <p class="panel-subtitle" id="grading-subtitle">-</p>
+            </div>
+            <div id="submission-badge"></div>
+          </div>
           <div class="table-responsive">
-            <table class="table align-middle mb-0 d-none" id="assignments-table">
-              <thead><tr><th>Mata pelajaran</th><th>Kelas</th><th>Tahun ajaran</th><th>Semester</th></tr></thead>
-              <tbody id="assignments-body"></tbody>
+            <table class="table align-middle mb-0">
+              <thead id="scores-head"></thead>
+              <tbody id="scores-body"><tr><td class="text-muted">Pilih penugasan lalu klik Muat Nilai.</td></tr></tbody>
             </table>
+          </div>
+          <div class="d-flex gap-2 mt-3 flex-wrap">
+            <button class="btn btn-primary" id="btn-save" type="button">Simpan Draft</button>
+            <button class="btn btn-ghost" id="btn-submit" type="button">Simpan & Ajukan</button>
+            <span class="text-muted align-self-center" id="save-status" style="font-size:.85rem;"></span>
           </div>
         </section>
       </main>
